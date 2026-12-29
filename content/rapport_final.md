@@ -64,7 +64,7 @@ La régression logistique a été retenue pour la cartographie finale, car l'obj
 
 ### 3.3 Cartographie de la susceptibilité
 
-<image src="content/carte_susceptibilite.png">
+<image src="carte_susceptibilite.png">
 
 La carte de susceptibilité permet de spatialiser les probabilités estimées par le modèle et de distinguer les secteurs présentant des niveaux de susceptibilité différents. Les résultats indiquent une relation entre les classes de susceptibilité et la présence de glissements dans l'inventaire : environ 64 % des observations de la classe de susceptibilité très élevée correspondent à des glissements, contre environ 7 % dans la classe faible.
 
