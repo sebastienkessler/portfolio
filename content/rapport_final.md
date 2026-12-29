@@ -84,9 +84,8 @@ L'ensemble des données et des résultats est organisé dans un GeoPackage, avec
 
 Le projet comprend également le notebook Python maître, le modèle QGIS utilisé pour le prétraitement ainsi que les fichiers nécessaires à la reproduction de l'analyse.
 
-**Lien vers le projet complet :** [Insérer le lien OneDrive]
+**Lien vers le projet complet :** [lien vers le dossier .zip](https://unils-my.sharepoint.com/:u:/r/personal/sebastien_kessler_1_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fsebastien%5Fkessler%5F1%5Funil%5Fch%2FDocuments%2FDocuments%2Fkessler%5Fsebastien%5Fprojet%2Ezip&parent=%2Fpersonal%2Fsebastien%5Fkessler%5F1%5Funil%5Fch%2FDocuments%2FDocuments&share=cQqrnEpm37%2DoRpFgadby4IQWEgUDZhUWtAhXVRsn6oEtJ%2DvZUg)
 
-**Lien vers le notebook / site web :** [Insérer le lien]
 
 ---
 
