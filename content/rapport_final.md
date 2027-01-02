@@ -94,3 +94,7 @@ Le projet comprend également le notebook Python maître, le modèle QGIS utilis
 Ce projet a permis de modéliser et de cartographier la susceptibilité aux glissements de terrain en Gruyère et en Veveyse à partir de variables topographiques, géologiques et hydrologiques. La comparaison des modèles montre que la régression logistique offre un meilleur rappel, tandis que le Random Forest obtient une meilleure précision globale. La carte finale met en évidence des différences spatiales de susceptibilité et permet d'identifier les secteurs où les conditions sont les plus favorables aux glissements.
 
 Malgré ces résultats, les incertitudes liées aux données sources, les observations manquantes et les limites des modèles doivent être prises en considération. L'intégration de variables supplémentaires et l'amélioration de la quantification des incertitudes permettraient d'affiner les prédictions et de renforcer la fiabilité de l'analyse.
+
+## Usage de l'IA
+
+Dans le cadre de ce rapport, j'ai eu recours à Claude et Chat GPT pour m'assister dans le développement et le débogage de code informatique, ainsi que pour la révision de la grammaire et de la syntaxe.
