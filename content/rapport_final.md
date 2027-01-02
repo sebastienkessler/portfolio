@@ -97,4 +97,4 @@ Malgré ces résultats, les incertitudes liées aux données sources, les observ
 
 ## Usage de l'IA
 
-Dans le cadre de ce rapport, j'ai eu recours à Claude et Chat GPT pour m'assister dans le développement et le débogage de code informatique, ainsi que pour la révision de la grammaire et de la syntaxe.
+Dans le cadre de ce rapport, j'ai eu recours à Claude et Chat GPT pour m'assister dans le développement et le débug de code informatique, ainsi que pour la révision de la grammaire et de la syntaxe.
